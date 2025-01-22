@@ -182,7 +182,7 @@ curl --request DELETE \
 ```
 
 ## Response parameters
--
+204 HTTP STATUS CODE - No Content
 
 ## Example response
 204 HTTP STATUS CODE - No Content
