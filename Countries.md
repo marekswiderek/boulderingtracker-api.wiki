@@ -5,7 +5,7 @@ Lists all countries.
 No authenitaction needed.
 
 ## Endpoint
-`/api/v1/countries`
+GET `/api/v1/countries`
 
 ## Request params/payload
 No extra params/payload needed.
@@ -51,7 +51,7 @@ Shows specific country.
 No authenitaction needed.
 
 ## Endpoint
-`/api/v1/countries/:id`
+GET `/api/v1/countries/:id`
 
 ## Request params/payload
 No params/payload needed.
@@ -83,12 +83,12 @@ Creates new country record and returns it's data.
 `Bearer JWT token` authentication needed for user with `admin` role assigned.
 
 ## Endpoint
-`/api/v1/countries/:id`
+POST `/api/v1/countries`
 
 ## Request params/payload
 | Parameter  | Type | Description | Mandatory?|
 | ------------- | ------------- | ------------- | ------------- |
-| name  | string  | Name of country  | <ul><li>- [x]</li></ul> |
+| name  | string  | Name of country  | <ul><li> [x] </li></ul> |
 
 ## Example request
 ```curl
@@ -117,4 +117,74 @@ curl --request POST \
   "name": "Spain",
   "created_at": "2025-01-22T13:57:47.154Z"
 }
+```
+
+# Update Country
+Updates existing country record and returns it's data after modification.
+
+## Authentication
+`Bearer JWT token` authentication needed for user with `admin` role assigned.
+
+## Endpoint
+PATCH/PUT `/api/v1/countries/:id`
+
+## Request params/payload
+| Parameter  | Type | Description | Mandatory?|
+| ------------- | ------------- | ------------- | ------------- |
+| name  | string  | Name of country  | <ul><li> [x] </li></ul> |
+
+## Example request
+```curl
+curl --request PUT \
+  --url http://localhost:3000/api/v1/countries/18 \
+  --header 'authorization: Bearer <<JWT_TOKEN>>' \
+  --header 'content-type: application/json' \
+  --data '{
+  "country": {
+    "name": "Spain"
+  }
+}'
+```
+
+## Response parameters
+| Parameter  | Type | Description | 
+| ------------- | ------------- | ------------- |
+| id  | bigint | ID of country |
+| name  | string  | Name of country  |
+| updated_at| string  | Timestamp of the most recent change to any of the data stored in the table. |
+
+## Example response
+```bash
+{
+  "name": "Switzerland",
+  "id": 18,
+  "updated_at": "2025-01-22T14:11:17.553Z"
+}
+```
+
+# Delete Country
+Destroys existing country record.
+
+## Authentication
+`Bearer JWT token` authentication needed for user with `admin` role assigned.
+
+## Endpoint
+DELETE `/api/v1/countries/:id`
+
+## Request params/payload
+No params/payload needed.
+
+## Example request
+```curl
+curl --request DELETE \
+  --url http://localhost:3000/api/v1/countries/18 \
+  --header 'authorization: Bearer <<JWT_TOKEN>>'
+```
+
+## Response parameters
+-
+
+## Example response
+204 HTTP STATUS CODE - No Content
+```bash
 ```
