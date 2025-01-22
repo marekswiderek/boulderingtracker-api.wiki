@@ -75,3 +75,46 @@ curl --request GET \
   "name": "Poland"
 }
 ```
+
+# Create Country
+Creates new country record and returns it's data.
+
+## Authentication
+`Bearer JWT token` authentication needed for user with `admin` role assigned.
+
+## Endpoint
+`/api/v1/countries/:id`
+
+## Request params/payload
+| Parameter  | Type | Description | Mandatory?|
+| ------------- | ------------- | ------------- | ------------- |
+| name  | string  | Name of country  | [x] |
+
+## Example request
+```curl
+curl --request POST \
+  --url http://localhost:3000/api/v1/countries \
+  --header 'authorization: Bearer <<JWT_TOKEN>>' \
+  --header 'content-type: application/json' \
+  --data '{
+  "country": {
+    "name": "Spain"
+  }
+}'
+```
+
+## Response parameters
+| Parameter  | Type | Description | 
+| ------------- | ------------- | ------------- |
+| id  | bigint | ID of country |
+| name  | string  | Name of country  |
+| created_at | string  | Timestamp when the record was first created in the database |
+
+## Example response
+```bash
+{
+  "id": 18,
+  "name": "Spain",
+  "created_at": "2025-01-22T13:57:47.154Z"
+}
+```
