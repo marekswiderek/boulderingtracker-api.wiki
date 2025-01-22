@@ -40,10 +40,6 @@ curl --request GET \
   {
     "id": 14,
     "name": "Spain"
-  },
-  {
-    "id": 17,
-    "name": "Test"
   }
 ]
 ```
