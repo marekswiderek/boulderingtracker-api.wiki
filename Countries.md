@@ -69,7 +69,7 @@ curl --request GET \
 | name  | string  | Name of country  |
 
 ## Example response
-```json
+```bash
 {
   "id": 1,
   "name": "Poland"
