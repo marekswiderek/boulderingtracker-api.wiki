@@ -88,7 +88,7 @@ Creates new country record and returns it's data.
 ## Request params/payload
 | Parameter  | Type | Description | Mandatory?|
 | ------------- | ------------- | ------------- | ------------- |
-| name  | string  | Name of country  | [x] |
+| name  | string  | Name of country  | <ul><li>- [x]</li></ul> |
 
 ## Example request
 ```curl
