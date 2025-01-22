@@ -1,14 +1,14 @@
 # Index Countries
-Returns serialized list of all countries.
+Lists all countries.
 
 ## Authentication
 No authenitaction needed.
 
-## ENDPOINT
+## Endpoint
 `/api/v1/countries`
 
 ## Request params/payload
-No params/payload needed.
+No extra params/payload needed.
 
 ## Example request
 ```
@@ -42,4 +42,36 @@ curl --request GET \
     "name": "Spain"
   }
 ]
+```
+
+# Show Country
+Shows specific country.
+
+## Authentication
+No authenitaction needed.
+
+## Endpoint
+`/api/v1/countries/:id`
+
+## Request params/payload
+No params/payload needed.
+
+## Example request
+```curl
+curl --request GET \
+  --url http://localhost:3000/api/v1/countries/1
+```
+
+## Response parameters
+| Parameter  | Type | Description | 
+| ------------- | ------------- | ------------- |
+| id  | bigint | ID of country |
+| name  | string  | Name of country  |
+
+## Example response
+```json
+{
+  "id": 1,
+  "name": "Poland"
+}
 ```
