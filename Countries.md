@@ -108,7 +108,7 @@ curl --request POST \
 | ------------- | ------------- | ------------- |
 | id  | bigint | ID of country |
 | name  | string  | Name of country  |
-| created_at | string  | Timestamp when the record was first created in the database |
+| created_at | datetime | Timestamp when the record was first created in the database |
 
 ## Example response
 ```bash
@@ -151,7 +151,7 @@ curl --request PUT \
 | ------------- | ------------- | ------------- |
 | id  | bigint | ID of country |
 | name  | string  | Name of country  |
-| updated_at| string  | Timestamp of the most recent change to any of the data stored in the table. |
+| updated_at| datetime | Timestamp of the most recent change to any of the data stored in the table. |
 
 ## Example response
 ```bash
