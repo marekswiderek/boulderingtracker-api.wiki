@@ -140,7 +140,7 @@ curl --request POST \
 Updates existing ascent record and returns it's data after modification.
 
 ## Authentication
-`Bearer JWT token` authentication needed for user with default `user` role assigned. User can update only ascents that have been created by himself (current_user.id == ascents.user_id verification).
+`Bearer JWT token` authentication needed for user with default `user` role assigned. User can update only ascents that have been created by himself (`current_user.id == ascents.user_id` verification).
 
 ## Endpoint
 PATCH/PUT `/api/v1/ascents/:id`
@@ -192,7 +192,7 @@ curl --request PUT \
 Destroys existing ascent record.
 
 ## Authentication
-`Bearer JWT token` authentication needed for user with default `user` role assigned. User can delete only ascents that have been created by himself (current_user.id == ascents.user_id verification).
+`Bearer JWT token` authentication needed for user with default `user` role assigned. User can delete only ascents that have been created by himself (`current_user.id == ascents.user_id` verification).
 
 ## Endpoint
 DELETE `/api/v1/ascents/:id`
