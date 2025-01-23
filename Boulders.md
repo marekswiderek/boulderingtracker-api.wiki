@@ -19,8 +19,11 @@ curl --request GET \
 ## Response parameters
 | Parameter  | Type | Description | 
 | ------------- | ------------- | ------------- |
-| id  | bigint | ID of country |
-| name  | string  | Name of country  |
+| id  | bigint | ID of boulder |
+| name  | string  | Name of boulder |
+| grade | string  | Grade of this boulder problem  |
+| ascents_count | integer | Number of total ascents of this boulder  |
+| region_id | bigint | ID of associated region  |
 
 ## Example response
 ```json
@@ -61,10 +64,21 @@ curl --request GET \
 ```
 
 ## Response parameters
+
+Boulder data parameters:
 | Parameter  | Type | Description | 
 | ------------- | ------------- | ------------- |
-| id  | bigint | ID of country |
-| name  | string  | Name of country  |
+| name  | string  | Name of boulder |
+| grade | string  | Grade of this boulder problem  |
+| ascents_count | integer | Number of total ascents of this boulder  |
+
+Included relationships ascents data attributes:
+| Parameter  | Type | Description | 
+| ------------- | ------------- | ------------- |
+| user_id | bigint | ID of user registering ascent |
+| ascent_date | date | Date when ascent has been done by user  |
+| attempts | integer | Number of attempts needed to finish the boulder problem  |
+
 
 ## Example response
 ```bash
@@ -116,7 +130,7 @@ curl --request GET \
 ```
 
 # Create Boulder
-Creates new country record and returns it's data.
+Creates new boulder record and returns it's data.
 
 ## Authentication
 `Bearer JWT token` authentication needed for user with `admin` role assigned.
@@ -127,7 +141,9 @@ POST `/api/v1/regions`
 ## Request params/payload
 | Parameter  | Type | Description | Mandatory?|
 | ------------- | ------------- | ------------- | ------------- |
-| name  | string  | Name of country  | <ul><li> [x] </li></ul> |
+| name  | string  | Name of boulder | <ul><li> [x] </li></ul> |
+| grade | string  | Name of boulder | <ul><li> [x] </li></ul> |
+| region_id | bigint | Name of boulder | <ul><li> [x] </li></ul> |
 
 ## Example request
 ```curl
@@ -147,9 +163,12 @@ curl --request POST \
 ## Response parameters
 | Parameter  | Type | Description | 
 | ------------- | ------------- | ------------- |
-| id  | bigint | ID of country |
-| name  | string  | Name of country  |
-| created_at | string  | Timestamp when the record was first created in the database |
+| id  | bigint | ID of boulder |
+| name  | string  | Name of boulder |
+| grade | string  | Grade of this boulder problem  |
+| ascents_count | integer | Number of total ascents of this boulder  |
+| region_id | bigint | ID of associated region  |
+| created_at | datetime | Timestamp when the record was first created in the database |
 
 ## Example response
 ```bash
@@ -175,7 +194,10 @@ PATCH/PUT `/api/v1/boulders/:id`
 ## Request params/payload
 | Parameter  | Type | Description | Mandatory?|
 | ------------- | ------------- | ------------- | ------------- |
-| name  | string  | Name of country  | <ul><li> [x] </li></ul> |
+| id | bigint | Name of boulder | <ul><li> [ ] </li></ul> |
+| name  | string  | Name of boulder | <ul><li> [ ] </li></ul> |
+| grade | string  | Name of boulder | <ul><li> [ ] </li></ul> |
+| region_id | bigint | Name of boulder | <ul><li> [ ] </li></ul> |
 
 ## Example request
 ```curl
@@ -193,9 +215,13 @@ curl --request PUT \
 ## Response parameters
 | Parameter  | Type | Description | 
 | ------------- | ------------- | ------------- |
-| id  | bigint | ID of country |
-| name  | string  | Name of country  |
-| updated_at| string  | Timestamp of the most recent change to any of the data stored in the table. |
+| id  | bigint | ID of boulder |
+| name  | string  | Name of boulder |
+| grade | string  | Grade of this boulder problem  |
+| ascents_count | integer | Number of total ascents of this boulder  |
+| region_id | bigint | ID of associated region  |
+| updated_at | datetime | Timestamp of the most recent change to any of the data stored in the table |
+
 
 ## Example response
 ```bash
