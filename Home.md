@@ -36,13 +36,13 @@ curl --request POST \
 Status parameters:
 | Parameter  | Type | Description | 
 | ------------- | ------------- | ------------- |
-| code| bigint | ID of ascent |
-| message | bigint | ID of user that registers an ascent |
+| code| bigint | RESPONSE HTTP STATUS CODE |
+| message | bigint | RESPONSE MESSAGE |
 
 Data parameters:
 | Parameter  | Type | Description |
 | ------------- | ------------- | ------------- |
-| id | bigint | E-mail address |
+| id | bigint | ID of created user |
 | email | string | E-mail address |
 | name | string | First name |
 | surname | string | Last name |
