@@ -151,7 +151,7 @@ curl --request PUT \
 | ------------- | ------------- | ------------- |
 | id  | bigint | ID of country |
 | name  | string  | Name of country  |
-| updated_at| datetime | Timestamp of the most recent change to any of the data stored in the table. |
+| updated_at| datetime | Timestamp of the most recent change to any of the data stored in the table |
 
 ## Example response
 ```bash
