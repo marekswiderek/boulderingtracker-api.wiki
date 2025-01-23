@@ -38,6 +38,7 @@ Status parameters:
 | ------------- | ------------- | ------------- |
 | code| bigint | ID of ascent |
 | message | bigint | ID of user that registers an ascent |
+
 Data parameters:
 | Parameter  | Type | Description |
 | ------------- | ------------- | ------------- |
@@ -45,7 +46,7 @@ Data parameters:
 | email | string | E-mail address |
 | name | string | First name |
 | surname | string | Last name |
-created_at
+| created_at | datetime | Timestamp when the record was first created in the database |
 
 ### Example response
 ```json
