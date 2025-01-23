@@ -105,7 +105,7 @@ Included relationships boulders data attributes:
       "type": "boulder_without_ascents",
       "attributes": {
         "name": "Dinos don't dyno",
-        "grade": "7b",
+        "grade": "7B",
         "ascents_count": 2
       }
     },
@@ -114,7 +114,7 @@ Included relationships boulders data attributes:
       "type": "boulder_without_ascents",
       "attributes": {
         "name": "The gift",
-        "grade": "7c",
+        "grade": "7C",
         "ascents_count": 0
       }
     }
