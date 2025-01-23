@@ -158,7 +158,7 @@ curl --request POST \
 | name  | string  | Name of country  |
 | boulders_count | integer | Total number of boulders available in this region |
 | country_id | bigint | ID of associated country |
-| created_at | string  | Timestamp when the record was first created in the database |
+| created_at | datetime | Timestamp when the record was first created in the database |
 
 ## Example response
 ```bash
@@ -206,7 +206,7 @@ curl --request PUT \
 | name  | string  | Name of country  |
 | boulders_count | integer | Total number of boulders available in this region |
 | country_id | bigint | ID of associated country |
-| updated_at| string  | Timestamp of the most recent change to any of the data stored in the table. |
+| updated_at| datetime | Timestamp of the most recent change to any of the data stored in the table. |
 
 ## Example response
 ```bash
