@@ -1,6 +1,7 @@
 Welcome to the boulderingtracker-api wiki!
 
 # Authentication
+Succesfully login request provides `Bearer <<JWT_TOKEN>>` - it can be used to authenticate user requests. Logout request revokes `<<JWT_TOKEN>>` and it won't be able to authenticate user requests anymore. 
 
 ## SIGN-UP
 Registers new user with default `user` role assigned.
